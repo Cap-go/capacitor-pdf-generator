@@ -318,24 +318,8 @@ final class PdfGeneratorOptions {
     }
 
     private static boolean resolveLandscape(PluginCall call) {
-        JSObject data = call.getData();
-        if (data != null && data.has("landscape")) {
-            Object landscapeOption = data.opt("landscape");
-            if (landscapeOption instanceof Boolean) {
-                return (Boolean) landscapeOption;
-            }
-            if (landscapeOption instanceof String) {
-                return ((String) landscapeOption).equalsIgnoreCase("landscape");
-            }
-        }
-
-        String orientation = call.getString("orientation");
-        if (orientation != null) {
-            return orientation.equalsIgnoreCase("landscape");
-        }
-
-        String landscapeString = call.getString("landscape", "portrait");
-        return landscapeString.equalsIgnoreCase("landscape");
+        String orientation = call.getString("orientation", "portrait");
+        return orientation != null && orientation.equalsIgnoreCase("landscape");
     }
 
     private static String ensurePdfExtension(String value) {

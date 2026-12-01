@@ -13,10 +13,6 @@ export interface PdfGeneratorCommonOptions {
    */
   orientation?: 'portrait' | 'landscape';
   /**
-   * @deprecated Use `orientation` instead. Kept for backward compatibility with the Cordova plugin.
-   */
-  landscape?: 'portrait' | 'landscape' | boolean;
-  /**
    * How the result should be returned. Defaults to `base64`.
    */
   type?: PdfGeneratorOutputType;

@@ -330,11 +330,7 @@ private struct PdfGeneratorOptions {
     }
 
     private static func orientationString(from call: CAPPluginCall) -> String {
-        if let landscapeFlag = call.options["landscape"] as? Bool {
-            return landscapeFlag ? "landscape" : "portrait"
-        }
-
-        let orientation = call.getString("orientation") ?? call.getString("landscape") ?? "portrait"
+        let orientation = call.getString("orientation") ?? "portrait"
         return orientation.lowercased()
     }
 
