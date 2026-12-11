@@ -110,8 +110,6 @@ if (result.type === 'base64') {
 }
 ```
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -122,6 +120,8 @@ if (result.type === 'base64') {
 - [`@capgo/capacitor-printer`](https://github.com/Cap-go/capacitor-printer) ([docs](https://capgo.app/docs/plugins/printer/)) — Generate PDF files with `capacitor-pdf-generator` or print HTML/PDFs directly with `capacitor-printer`.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
