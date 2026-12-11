@@ -112,6 +112,17 @@ if (result.type === 'base64') {
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Related & complementary Capgo plugins
+
+- [`@capgo/capacitor-file-opener`](https://github.com/Cap-go/capacitor-file-opener) ([docs](https://capgo.app/docs/plugins/file-opener/)) — Generating PDF files natively from HTML strings or remote URLs. Pairs directly with `capacitor-pdf-viewer`, `capacitor-file-opener`, `capacitor-file-sharer`, and `capacitor-printer`.
+- [`@capgo/capacitor-pdf-viewer`](https://github.com/Cap-go/capacitor-pdf-viewer) ([docs](https://capgo.app/docs/plugins/pdf-viewer/)) — Generate PDFs from HTML/URLs with `capacitor-pdf-generator` and display them in-app with `capacitor-pdf-viewer`.
+- [`@capgo/capacitor-printer`](https://github.com/Cap-go/capacitor-printer) ([docs](https://capgo.app/docs/plugins/printer/)) — Generate PDF files with `capacitor-pdf-generator` or print HTML/PDFs directly with `capacitor-printer`.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`fromURL(...)`](#fromurl)
