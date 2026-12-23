@@ -58,6 +58,8 @@ See the [Capacitor PDF Generator plugin documentation](https://capgo.app/docs/pl
 
 > **Note:** The major version of this plugin follows the major version of Capacitor. Use the version that matches your Capacitor installation (e.g., plugin v9 for Capacitor 9). Only the latest major version is actively maintained.
 
+On Capacitor 8? See [Migrating from v8 to v9](#migrating-from-v8-to-v9) before installing (v9 removes the `landscape` option).
+
 ## Install
 
 You can use our AI-Assisted Setup to install the plugin. Add the Capgo skills to your AI tool using the following command:
